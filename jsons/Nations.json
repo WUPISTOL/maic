@@ -54,7 +54,7 @@
     "Starts with [Planned Economy] adopted",
     "Starts with [Communism] adopted",
     "Starts with [Order Complete] adopted",
-	"Starts with [Guilds]", "Starts with [Iron Working]", "Starts with [Mathematics]", "Starts with [Currency]", "Starts with [Banking]", "Starts with [Metal Casting]", "Starts with [Calendar]", "Starts with [Writing]", "Starts with [The Wheel]", "Starts with [Masonry]","Starts with [Scientific Theory]", "Starts with [Chemistry]", "Starts with [Economics]", "Starts with [Compass]", "Starts with [Astronomy]", "Starts with [Education]"]
+	"Starts with [Gunpowder]", "Starts with [Printing Press]", "Starts with [Optics]", "Starts with [Civil Service]", "Starts with [Construction]", "Starts with [Guilds]", "Starts with [Iron Working]", "Starts with [Mathematics]", "Starts with [Currency]", "Starts with [Banking]", "Starts with [Metal Casting]", "Starts with [Calendar]", "Starts with [Writing]", "Starts with [The Wheel]", "Starts with [Masonry]","Starts with [Philosophy]", "Starts with [Scientific Theory]", "Starts with [Chemistry]", "Starts with [Economics]", "Starts with [Compass]", "Starts with [Astronomy]", "Starts with [Education]"]
 		"cities": ["Zona Grestremo","Zona Liga","Zona 444","Godai","Igrestructa","Sinfaxi","Canidocan","Quegua","Krondor",
 			"Albadura","Solscelus","Mamabris","Intanegra","Altacaritas","Solid-Grabak","Cedrica","Murufi","Gioleus","Kiltari",
 			"Titua","Calivela","Dagastodon","Pecata","Aloque","Fuamaica","Ducinopon","Ruminacion","Rects"]
