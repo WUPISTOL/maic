@@ -76,7 +76,9 @@
 	"Starts with [Economics]",
 	"Starts with [Compass]",
 	"Starts with [Astronomy]",
-	"Starts with [Education]"]
+	"Starts with [Education]",
+	"Starts with [Physics]",
+	"Starts with [Steel]"]
 		"cities": ["Zona Grestremo","Zona Liga","Zona 444","Godai","Igrestructa","Sinfaxi","Canidocan","Quegua","Krondor",
 			"Albadura","Solscelus","Mamabris","Intanegra","Altacaritas","Solid-Grabak","Cedrica","Murufi","Gioleus","Kiltari",
 			"Titua","Calivela","Dagastodon","Pecata","Aloque","Fuamaica","Ducinopon","Ruminacion","Rects"]
