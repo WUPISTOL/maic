@@ -80,7 +80,12 @@
 	"Starts with [Physics]",
 	"Starts with [Steel]",
 	"Starts with [Engineering]",
-	"Starts with [Machinery]"]
+	"Starts with [Machinery]",
+	"Starts with [Fertilizer]",
+	"Starts with [Biology]",
+	"Starts with [Industrialization]",
+	"Starts with [Fertilizer]",
+	"Starts with [Steam Power]"]
 		"cities": ["Zona Grestremo","Zona Liga","Zona 444","Godai","Igrestructa","Sinfaxi","Canidocan","Quegua","Krondor",
 			"Albadura","Solscelus","Mamabris","Intanegra","Altacaritas","Solid-Grabak","Cedrica","Murufi","Gioleus","Kiltari",
 			"Titua","Calivela","Dagastodon","Pecata","Aloque","Fuamaica","Ducinopon","Ruminacion","Rects"]
